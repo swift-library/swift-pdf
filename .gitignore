@@ -13,5 +13,5 @@ DerivedData/
 __pycache__/
 /.agent/*
 !/.agent/instructions/
-!/.agent/agents.json
+!/.agent/agents.yaml
 !/.agent/agents.resolved
